@@ -12,6 +12,7 @@ uint8_t TxData[8] = {0x11, 0x22, 0x33, 0x44};
 uint32_t RxID;
 uint8_t RxLength;
 uint8_t RxData[8];
+int a;
 
 int main(void)
 {
@@ -28,7 +29,7 @@ int main(void)
 	while (1)
 	{
 		KeyNum = Key_GetNum();
-		
+		a++;
 		if (KeyNum == 1)
 		{
 			TxData[0] ++;
